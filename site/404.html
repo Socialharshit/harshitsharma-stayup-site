@@ -1,6 +1,19 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- Google tag (Google Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4P8ZHG6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script>/* Key events: WhatsApp and Calendly taps (no personal details are sent) */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';
+ if(h.indexOf('wa.me/')>-1||h.indexOf('api.whatsapp.com')>-1)gtag('event','whatsapp_click',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname});
+ else if(h.indexOf('calendly.com/')>-1)gtag('event','calendly_click',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname});},true);
+</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Page not found | StayUp Social</title>

@@ -1,6 +1,19 @@
 <!doctype html>
 <html lang="en" data-paths>
 <head>
+<!-- Google tag (Google Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P4P8ZHG6"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<script>/* Key events: WhatsApp and Calendly taps (no personal details are sent) */
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.href||'';
+ if(h.indexOf('wa.me/')>-1||h.indexOf('api.whatsapp.com')>-1)gtag('event','whatsapp_click',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname});
+ else if(h.indexOf('calendly.com/')>-1)gtag('event','calendly_click',{link_text:(a.textContent||'').trim().slice(0,60),page_path:location.pathname});},true);
+</script>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Contact StayUp Social | Free 45-Minute Strategy Call</title>
@@ -2307,7 +2320,7 @@ html.cursor-on .pbf input,html.cursor-on .pbf textarea{cursor:text!important}
   if(d.whatsapp&&d.whatsapp.replace(/\D/g,'').length<8){err.textContent='That WhatsApp number looks too short. Check it and try again.';f.whatsapp.focus();return}
   err.textContent=''; go.disabled=true; go.textContent='Sending…';
   deliver(d).then(function(ok){
-   if(ok){qSave(q().filter(function(x){return x.name!==d.name||x.email!==d.email||x.whatsapp!==d.whatsapp}));form.reset();step('ok');dlg.querySelector('[data-step=ok]').focus();return}
+   if(ok){qSave(q().filter(function(x){return x.name!==d.name||x.email!==d.email||x.whatsapp!==d.whatsapp}));form.reset();try{gtag('event','generate_lead',{form_name:'personal_brand',package:d.package||''})}catch(_){}step('ok');dlg.querySelector('[data-step=ok]').focus();return}
    var a=q(); if(a.every(function(x){return x.sent_at!==d.sent_at})){a.push(d); qSave(a)}
    go.disabled=false; go.textContent='Send my request';
    step('retry'); dlg.querySelector('[data-step=retry]').focus();
