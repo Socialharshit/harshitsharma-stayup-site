@@ -133,8 +133,8 @@ main{position:relative;z-index:1}
 /* desktop nav: centred frosted capsule with a sliding active pill */
 .top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(127,239,255,.55) 30%,rgba(18,216,250,.9) 50%,rgba(127,239,255,.55) 70%,transparent);opacity:.6;pointer-events:none}
 .nav{position:relative;display:flex;gap:2px;padding:5px;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid rgba(127,239,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 10px 30px -18px rgba(0,0,0,.9)}
-.nav button{position:relative;z-index:1;font-family:var(--f-label);font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:10px 18px 9px;border-radius:999px;color:rgba(200,214,255,.7);transition:color .3s,background .3s}
-.nav button:hover{color:#fff;background:rgba(127,239,255,.08)}
+.nav button,.nav a{position:relative;z-index:1;font-family:var(--f-label);font-size:12px;letter-spacing:.2em;text-transform:uppercase;padding:10px 18px 9px;border-radius:999px;color:rgba(200,214,255,.7);transition:color .3s,background .3s}
+.nav button:hover,.nav a:hover{color:#fff;background:rgba(127,239,255,.08)}
 .nav button[aria-current="page"]{color:#fff;background:none}
 .nav-ind{position:absolute;z-index:0;top:5px;bottom:5px;left:0;width:0;border-radius:999px;background:linear-gradient(160deg,#2a4bff,#1F3FFF 50%,#0091f0);box-shadow:0 6px 18px -6px rgba(18,216,250,.8),inset 0 1px 0 rgba(255,255,255,.3);transition:transform .55s cubic-bezier(.34,1.35,.5,1),width .45s cubic-bezier(.34,1.35,.5,1),opacity .3s;opacity:0}
 .top-r{display:flex;align-items:center;gap:10px}
@@ -144,7 +144,7 @@ main{position:relative;z-index:1}
 .nav-cta:hover{transform:translateY(-1px);box-shadow:0 12px 30px -10px rgba(18,216,250,.95)}
 .nav-cta:hover svg{transform:translateX(2px)}
 @media (min-width:761px){.top-in{display:grid;grid-template-columns:1fr auto 1fr}.top-r{justify-self:end}}
-@media (max-width:1100px) and (min-width:761px){.top .nav-cta{width:40px;padding:0;justify-content:center}.top .nav-cta span{display:none}.top .nav-cta svg{background:none;color:#000538;padding:0;width:22px;height:22px}.nav button{padding:10px 13px 9px;letter-spacing:.14em}.likes small{display:none}}
+@media (max-width:1100px) and (min-width:761px){.top .nav-cta{width:40px;padding:0;justify-content:center}.top .nav-cta span{display:none}.top .nav-cta svg{background:none;color:#000538;padding:0;width:22px;height:22px}.nav button,.nav a{padding:10px 13px 9px;letter-spacing:.14em}.likes small{display:none}}
 .likes{display:flex;align-items:center;gap:7px;padding:7px 12px 7px 10px;border-radius:999px;background:var(--glass);border:1px solid var(--line);font-variant-numeric:tabular-nums;font-weight:600;color:var(--ice);white-space:nowrap}
 .likes svg{width:16px;height:16px;flex:none}
 .likes small{font-weight:400;color:var(--steel);font-size:12px}
@@ -162,13 +162,13 @@ main{position:relative;z-index:1}
   .top .nav-cta{display:none}
   .draft{display:none}
   /* floating dock with a sliding active pill */
-  .bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;left:max(14px,env(safe-area-inset-left,0px));right:max(14px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:20;padding:6px;border-radius:26px;background:linear-gradient(180deg,rgba(16,28,120,.88),rgba(0,4,46,.95));-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(127,239,255,.16);box-shadow:0 18px 40px -12px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.1)}
+  .bar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;left:max(14px,env(safe-area-inset-left,0px));right:max(14px,env(safe-area-inset-right,0px));bottom:calc(12px + env(safe-area-inset-bottom,0px));z-index:20;padding:6px;border-radius:26px;background:linear-gradient(180deg,rgba(16,28,120,.88),rgba(0,4,46,.95));-webkit-backdrop-filter:blur(18px) saturate(1.4);backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(127,239,255,.16);box-shadow:0 18px 40px -12px rgba(0,0,0,.8),inset 0 1px 0 rgba(255,255,255,.1)}
   .bar::before{content:"";position:absolute;left:18%;right:18%;top:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(127,239,255,.9),transparent)}
   body::after{content:"";position:fixed;left:0;right:0;bottom:0;height:calc(110px + env(safe-area-inset-bottom,0px));z-index:19;pointer-events:none;background:linear-gradient(to top,rgba(0,3,36,.92),rgba(0,3,36,0))}
-  .bar-ind{position:absolute;top:6px;bottom:6px;left:6px;width:calc((100% - 12px) / 4);border-radius:20px;background:linear-gradient(160deg,#2a4bff,#1F3FFF 50%,#0091f0);box-shadow:0 8px 20px -6px rgba(18,216,250,.7),inset 0 1px 0 rgba(255,255,255,.3);transform:translateX(calc(var(--k,0) * 100%));transition:transform .55s cubic-bezier(.34,1.35,.5,1),opacity .3s}
-  .bar button{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:52px;border-radius:20px;font:600 10.5px/1 var(--f-body);letter-spacing:.03em;color:rgba(200,214,255,.62);transition:color .3s,transform .2s}
-  .bar button:active{transform:scale(.92)}
-  .bar button svg{width:22px;height:22px;transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
+  .bar-ind{position:absolute;top:6px;bottom:6px;left:6px;width:calc((100% - 12px) / 5);border-radius:20px;background:linear-gradient(160deg,#2a4bff,#1F3FFF 50%,#0091f0);box-shadow:0 8px 20px -6px rgba(18,216,250,.7),inset 0 1px 0 rgba(255,255,255,.3);transform:translateX(calc(var(--k,0) * 100%));transition:transform .55s cubic-bezier(.34,1.35,.5,1),opacity .3s}
+  .bar button,.bar a{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;height:52px;border-radius:20px;font:600 10.5px/1 var(--f-body);letter-spacing:.03em;color:rgba(200,214,255,.62);transition:color .3s,transform .2s}
+  .bar button:active,.bar a:active{transform:scale(.92)}
+  .bar button svg,.bar a svg{width:22px;height:22px;transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
   .bar button[aria-current="page"]{color:#fff}
   .bar button[aria-current="page"] svg{color:#fff;transform:translateY(-1px) scale(1.08);filter:drop-shadow(0 0 6px rgba(127,239,255,.75))}
   body.modal-open::after,body.modal-open .bar{opacity:0;pointer-events:none}
@@ -185,6 +185,7 @@ main{position:relative;z-index:1}
 .alt-read{position:absolute;right:0;bottom:-34px;font-variant-numeric:tabular-nums;font-size:11px;color:var(--ice);white-space:nowrap;text-align:right}
 @media (max-width:760px){ .alt-ticks{display:none} .alt{right:calc(8px + env(safe-area-inset-right,0px));height:36vh} .alt-read{display:none} }
 
+.nav a,.bar a{text-decoration:none}
 /* Custom cursor */
 #cur{position:fixed;left:0;top:0;z-index:100;pointer-events:none;display:none}
 @media (pointer:fine){
@@ -926,7 +927,7 @@ body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-r
 .top-in::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(55% 140% at 18% -50%,rgba(255,255,255,.2),transparent 62%)}
 .top-in > *{position:relative}
 .nav{padding:4px;background:rgba(0,3,40,.35);border:1px solid rgba(255,255,255,.08);box-shadow:inset 0 1px 3px rgba(0,0,0,.35)}
-.nav button{padding:10px 18px 9px}
+.nav button,.nav a{padding:10px 18px 9px}
 .nav-ind{top:4px;bottom:4px;box-shadow:0 6px 18px -6px rgba(18,216,250,.8),inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 0 rgba(0,0,0,.15)}
 .top .likes{height:40px;box-sizing:border-box;background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.12)}
 .icon-btn{border-radius:50%;background:var(--g-bg);border-color:var(--g-bd);box-shadow:var(--g-hi)}
@@ -1209,6 +1210,7 @@ html.perf-2 .wk-lb{background:rgba(0,3,31,.97)}
     <symbol id="i-rocket" viewBox="0 0 48 48"><path d="M24 4c7 5 10 13 9 23l-4 6H19l-4-6c-1-10 2-18 9-23z" fill="#fff"/><circle cx="24" cy="19" r="4.2" fill="#1F3FFF"/><path d="M15 27l-6 7 7-1M33 27l6 7-7-1" fill="#12D8FA"/><path d="M20 34c0 4 2 7 4 10 2-3 4-6 4-10z" fill="#FF2D55"/></symbol>
     <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM9.3 4v16M14.7 4v16M4 9.3h16M4 14.7h16" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
     <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 7h3.5c5 0 6 10 11 10H21M3 17h3.5c2 0 3.2-1.5 4.2-3.3M14 8.7C15 7.6 16.1 7 17.5 7H21M18 4l3 3-3 3M18 14l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-blog" viewBox="0 0 24 24"><path d="M6 3.5h9l3.5 3.5v13.5H6zM15 3.5V7h3.5M9 11h6M9 14.5h6M9 18h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
     <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
     <symbol id="i-reel" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3.5 8.5h17M8 3.5l3 5M13.5 3.5l3 5" stroke="currentColor" stroke-width="1.8"/><path d="M10.5 12v5l4.2-2.5z" fill="currentColor"/></symbol>
     <symbol id="i-dm" viewBox="0 0 24 24"><path d="M12 3.5c-5 0-8.5 3.5-8.5 8 0 2.4 1 4.4 2.8 5.9L6 20.5l3.3-1.6c.9.3 1.8.4 2.7.4 5 0 8.5-3.5 8.5-8s-3.5-7.8-8.5-7.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m7.5 13.5 3-3.2 2.3 2 3.7-3.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
@@ -1234,6 +1236,7 @@ html.perf-2 .wk-lb{background:rgba(0,3,31,.97)}
       <button data-go="home" data-hot>Home</button>
       <button data-go="services" data-hot>Services</button>
       <button data-go="work" data-hot>Work</button>
+      <a href="/blog/" data-hot>Blog</a>
       <button data-go="dm" data-hot>DM</button>
     </nav>
     <div class="top-r">
@@ -1663,6 +1666,7 @@ html.perf-2 .wk-lb{background:rgba(0,3,31,.97)}
             <li><a href="/" data-go="home" data-hot>Home</a></li>
             <li><a href="/services" data-go="services" data-hot>Services</a></li>
             <li><a href="/work" data-go="work" data-hot>Work</a></li>
+            <li><a href="/blog/" data-hot>Blog</a></li>
             <li><a href="/contact" data-go="dm" data-hot>Contact</a></li>
           </ul></div>
           <div><h3>Services</h3><ul>
@@ -1967,6 +1971,7 @@ html.perf-2 .wk-lb{background:rgba(0,3,31,.97)}
             <li><a href="/" data-go="home" data-hot>Home</a></li>
             <li><a href="/services" data-go="services" data-hot>Services</a></li>
             <li><a href="/work" data-go="work" data-hot>Work</a></li>
+            <li><a href="/blog/" data-hot>Blog</a></li>
             <li><a href="/contact" data-go="dm" data-hot>Contact</a></li>
           </ul></div>
           <div><h3>Services</h3><ul>
@@ -2030,6 +2035,7 @@ html.perf-2 .wk-lb{background:rgba(0,3,31,.97)}
             <li><a href="/" data-go="home" data-hot>Home</a></li>
             <li><a href="/services" data-go="services" data-hot>Services</a></li>
             <li><a href="/work" data-go="work" data-hot>Work</a></li>
+            <li><a href="/blog/" data-hot>Blog</a></li>
             <li><a href="/contact" data-go="dm" data-hot>Contact</a></li>
           </ul></div>
           <div><h3>Services</h3><ul>
@@ -2114,6 +2120,7 @@ html.perf-2 .wk-lb{background:rgba(0,3,31,.97)}
             <li><a href="/" data-go="home" data-hot>Home</a></li>
             <li><a href="/services" data-go="services" data-hot>Services</a></li>
             <li><a href="/work" data-go="work" data-hot>Work</a></li>
+            <li><a href="/blog/" data-hot>Blog</a></li>
             <li><a href="/contact" data-go="dm" data-hot>Contact</a></li>
           </ul></div>
           <div><h3>Services</h3><ul>
@@ -2150,6 +2157,7 @@ html.perf-2 .wk-lb{background:rgba(0,3,31,.97)}
   <button data-go="home"><svg><use href="#i-home"/></svg>Home</button>
   <button data-go="services"><svg><use href="#i-grid"/></svg>Services</button>
   <button data-go="work"><svg><use href="#i-reel"/></svg>Work</button>
+  <a href="/blog/"><svg><use href="#i-blog"/></svg>Blog</a>
   <button data-go="dm"><svg><use href="#i-dm"/></svg>DM</button>
 </nav>
 
@@ -2453,7 +2461,7 @@ function placeNavInd(v){ const ind=$('.nav-ind'), b=$(`.nav [data-go="${v}"]`); 
 addEventListener('resize',()=>placeNavInd(S.view)); document.fonts&&document.fonts.ready.then(()=>placeNavInd(S.view));
 function setNav(v){$$('.nav [data-go],.bar [data-go]').forEach(b=>{if(b.dataset.go===v) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current')});
   placeNavInd(v);
-  const k=['home','services','work','dm'].indexOf(v), ind=$('.bar-ind'); if(ind){ind.style.opacity=k<0?0:1; if(k>=0) $('nav.bar').style.setProperty('--k',k)}}
+  const k=['home','services','work','blog','dm'].indexOf(v), ind=$('.bar-ind'); if(ind){ind.style.opacity=k<0?0:1; if(k>=0) $('nav.bar').style.setProperty('--k',k)}}
 function swap(v,opts={}){
   $$('.view').forEach(el=>el.hidden=el.dataset.view!==v);
   setHead(v);
