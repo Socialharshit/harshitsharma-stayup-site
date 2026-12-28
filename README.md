@@ -49,3 +49,12 @@ Every device gets the same full look (3D sky, moving gallery wall, glass). The h
 ## Contact form
 
 The DM page sends leads to Netlify Forms (form name `contact`). Turn on **Forms → Enable form detection** in Netlify once, and add an email notification. If a send fails, the chat offers a pre-filled WhatsApp message instead.
+
+## Personal branding requests
+
+The personal branding section (on Home and Services) has three buttons, Start with Presence, Start with Authority and Get my free audit. Each opens a short request form (`#pbf` in `index.html`).
+
+- Requests are emailed to stayupsocial@gmail.com by **Web3Forms** (free plan, 250 a month). The access key is in `W3F_KEY`. It is public by design and only says where to send. Manage it at web3forms.com with stayupsocial@gmail.com.
+- If Web3Forms fails, the form tries Netlify Forms (form `personal-brand`). That route only works once **Forms → Enable form detection** is on in Netlify.
+- The visitor sees "Request sent" only after one of the two routes accepts the request. Otherwise they see "Not sent yet" with Try again, and the request is kept on their device and resent in the background.
+- Web3Forms rejects requests from servers, so test the form from a real phone or laptop.
