@@ -2266,7 +2266,7 @@ html.cursor-on .pbf input,html.cursor-on .pbf textarea{cursor:text!important}
   if(!W3F_KEY||W3F_KEY.indexOf('__')===0) return Promise.resolve(false);
   var payload=Object.assign({access_key:W3F_KEY,subject:'New personal branding request: '+d.name+' ('+d.package+')',from_name:'StayUp Social website',botcheck:''},d);
   if(d.email) payload.replyto=d.email;
-  return timed('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
+  return timed('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:new URLSearchParams(payload)})
    .then(function(r){return r.json().then(function(j){return !!(j&&j.success)},function(){return false})}).catch(function(){return false});
  }
  function viaNetlify(d){ // second route: Netlify Forms (works once form detection is on)
