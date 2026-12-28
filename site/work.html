@@ -1324,6 +1324,201 @@ html.perf-2 .wk-lb{background:rgba(0,3,31,.97)}
     </div>
   </section>
 
+<!-- ===== COPY FROM HERE (Harvey) ===== -->
+<!-- Paste this whole block twice: 1) Home, just before the section with id s4 (Services stack). 2) Services, just before the section with class steps (How we work). -->
+<style>
+.pb{--blue:#1F3FFF;--navy:#000538;--cream:#FEF5E9;--sun:#FFC93C;--coral:#FF6B5E;
+  --d:'Fredoka',system-ui,sans-serif;--s:'Instrument Serif',serif;--l:'Josefin Sans',system-ui,sans-serif;
+  font-family:'Inter',system-ui,sans-serif;color:var(--navy);line-height:1.55;background:var(--cream);position:relative;z-index:1;text-align:left;overflow:hidden;
+  width:min(1240px,calc(100vw - 40px));left:50%;transform:translateX(-50%);margin:90px 0;border-radius:44px}
+.pb,.pb *{box-sizing:border-box}
+.pb *{margin:0;padding:0}
+.pb .pb-wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.pb .pb-eye{font:600 13px var(--l);letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.pb h2,.pb h3,.pb h4{text-transform:none;color:inherit}
+.pb h2{letter-spacing:0;font:700 clamp(40px,6.2vw,76px)/1.02 var(--d);letter-spacing:-.01em}
+.pb h3{letter-spacing:0;font:700 clamp(30px,3.8vw,46px)/1.08 var(--d);margin:12px 0 14px}
+.pb em{font-family:var(--s);font-style:italic;font-weight:400;font-size:1.1em}
+.pb a.pb-btn{display:inline-block;font:600 16px 'Inter',sans-serif;text-decoration:none;padding:16px 26px;border-radius:99px;transition:transform .2s}
+.pb a.pb-btn:hover{transform:translateY(-3px)}
+.pb :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+.pb .pb-hero{background:var(--blue);color:#fff;padding:88px 0 96px;overflow:hidden}
+.pb .pb-hero .pb-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.pb .pb-hero .pb-eye{color:#fff;opacity:.85}
+.pb .pb-hero h2{margin:18px 0 22px}
+.pb .pb-hero h2 em{color:var(--sun)}
+.pb .pb-hero .pb-lede{font-size:19px;max-width:540px;color:#e3e8ff}
+.pb .pb-ask{font:600 18px var(--d);margin:34px 0 14px}
+.pb .pb-chips{display:flex;flex-wrap:wrap;gap:10px;max-width:560px}
+.pb .pb-chips button{font:500 15px 'Inter',sans-serif;color:#fff;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.4);
+  padding:11px 17px;border-radius:99px;cursor:pointer}
+.pb .pb-chips button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--navy);font-weight:600}
+
+.pb .pb-stage{position:relative;justify-self:center;width:320px}
+.pb .pb-stage::before{content:"";position:absolute;inset:40px -70px 30px;background:var(--sun);border-radius:50%}
+.pb .pb-phone{position:relative;background:var(--navy);border-radius:44px;padding:12px;transform:rotate(4deg);box-shadow:0 40px 70px -30px rgba(0,5,56,.7)}
+.pb .pb-screen{background:#fff;color:var(--navy);border-radius:33px;padding:22px 16px 16px}
+.pb .pb-who{display:flex;gap:13px;align-items:center}
+.pb .pb-face{width:62px;height:62px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:30px;background:var(--cream);border:3px solid var(--coral)}
+.pb .pb-who b{display:block;font:600 17px var(--d)}
+.pb .pb-who span{font-size:13px;color:#565b7d;line-height:1.35;display:block}
+.pb .pb-tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.pb .pb-tile{min-height:124px;border-radius:16px;padding:12px;font:600 15px/1.22 var(--d);display:flex;flex-direction:column;justify-content:space-between}
+.pb .pb-tile i{font:600 11px var(--l);letter-spacing:.1em;text-transform:uppercase}
+.pb .pb-t1{background:var(--navy);color:#fff}.pb .pb-t2{background:var(--sun)}.pb .pb-t3{background:var(--coral)}.pb .pb-t4{background:#DDE3FF}
+.pb .pb-ex{text-align:center;font-size:12px;color:#565b7d;margin-top:12px}
+.pb .pb-pop{animation:pbpop .35s ease both}
+@keyframes pbpop{from{transform:scale(.94)}to{transform:none}}
+
+.pb .pb-sec{padding:88px 0 0}
+.pb .pb-split{display:grid;grid-template-columns:1fr 1fr;border-radius:32px;overflow:hidden;margin-top:36px}
+.pb .pb-split>div{padding:40px}
+.pb .pb-you{background:#fff}.pb .pb-we{background:var(--navy);color:#fff}
+.pb .pb-split h4{font:700 28px var(--d);margin-bottom:18px}
+.pb .pb-split li{list-style:none;font-size:17px;padding:13px 0;border-top:1px solid rgba(0,5,56,.12)}
+.pb .pb-we li{border-color:rgba(255,255,255,.18)}
+
+.pb .pb-pk{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px;align-items:start}
+.pb .pb-p{background:#fff;border-radius:32px;padding:38px}
+.pb .pb-p.pb-hl{background:var(--blue);color:#fff}
+.pb .pb-p h4{font:700 36px/1 var(--d)}
+.pb .pb-p .pb-for{margin:10px 0 24px;font-size:16px;opacity:.85}
+.pb .pb-big{display:flex;gap:28px;margin-bottom:22px}
+.pb .pb-big b{display:block;font:700 52px/1 var(--d);color:var(--blue)}
+.pb .pb-hl .pb-big b{color:var(--sun)}
+.pb .pb-big span{font-size:14px}
+.pb .pb-p li{list-style:none;padding:11px 0 11px 30px;position:relative;font-size:16px;border-top:1px solid rgba(0,5,56,.1)}
+.pb .pb-p.pb-hl li{border-color:rgba(255,255,255,.22)}
+.pb .pb-p li::before{content:"✓";position:absolute;left:2px;font-weight:600;color:var(--blue)}
+.pb .pb-p.pb-hl li::before{color:var(--sun)}
+.pb .pb-p .pb-btn{margin-top:24px;background:var(--navy);color:#fff}
+.pb .pb-p.pb-hl .pb-btn{background:#fff;color:var(--blue)}
+.pb .pb-quote{margin-top:18px;font-size:15px;color:#4a4f72}
+
+.pb ol.pb-steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:34px}
+.pb .pb-steps li{border-top:4px solid var(--blue);padding-top:18px}
+.pb .pb-steps b{font:600 21px var(--d);display:block;margin-bottom:6px}
+.pb .pb-steps p{font-size:15.5px;color:#3a3f66}
+
+.pb details{background:#fff;border-radius:20px;padding:20px 26px;margin-top:12px}
+.pb summary{font:600 19px var(--d);cursor:pointer}
+.pb details p{margin-top:10px;color:#3a3f66;max-width:760px}
+
+.pb .pb-end{background:var(--sun);border-radius:36px;padding:56px;margin:88px 0;display:flex;justify-content:space-between;align-items:center;gap:32px}
+.pb .pb-end h3{margin:0 0 10px;max-width:640px}
+.pb .pb-end .pb-btn{background:var(--navy);color:#fff;white-space:nowrap}
+@media(max-width:900px){
+ .pb{width:calc(100vw - 20px);border-radius:30px;margin:60px 0}
+ .pb .pb-wrap{padding:0 20px}
+ .pb .pb-hero{padding:60px 0 72px}
+ .pb .pb-hero .pb-wrap,.pb .pb-split,.pb .pb-pk{grid-template-columns:1fr}
+ .pb .pb-stage{width:290px;margin-top:8px}.pb .pb-stage::before{inset:40px -20px 30px}
+ .pb ol.pb-steps{grid-template-columns:1fr 1fr}
+ .pb .pb-sec{padding-top:64px}.pb .pb-split>div,.pb .pb-p{padding:28px}
+ .pb .pb-end{flex-direction:column;align-items:flex-start;padding:36px 28px;margin:64px 0}
+}
+@media(max-width:520px){.pb ol.pb-steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.pb .pb-pop{animation:none}.pb a.pb-btn{transition:none}}
+</style>
+
+<section class="pb" aria-label="Personal branding">
+ <div class="pb-hero"><div class="pb-wrap">
+  <div>
+   <div class="pb-eye">Personal branding</div>
+   <h2>Everyone has a talent. <em>Show yours</em> to the world.</h2>
+   <p class="pb-lede">You bring what you know, what you make or what you do best. We turn it into content people remember you for: planned, scripted, edited and posted every month.</p>
+   <p class="pb-ask">What are you known for? Pick one.</p>
+   <div class="pb-chips" role="group" aria-label="What are you known for?"></div>
+  </div>
+  <div class="pb-stage"><div class="pb-phone"><div class="pb-screen" aria-live="polite"></div></div></div>
+ </div></div>
+
+ <div class="pb-wrap">
+  <div class="pb-sec">
+   <h3>You do the talking. <em>We do the rest.</em></h3>
+   <div class="pb-split">
+    <div class="pb-you"><h4>Your part</h4><ul>
+     <li>Tell us your story and what you're good at</li>
+     <li>Show up for one or two guided shoots a month</li>
+     <li>Approve your content before it goes live</li></ul></div>
+    <div class="pb-we"><h4>Our part</h4><ul>
+     <li>Find the topics people should know you for</li>
+     <li>Write your scripts in the way you speak</li>
+     <li>Direct the shoot, then edit and design everything</li>
+     <li>Post it all and tell you what worked</li></ul></div>
+   </div>
+  </div>
+
+  <div class="pb-sec">
+   <h3>Two ways to <em>build your name</em></h3>
+   <div class="pb-pk">
+    <div class="pb-p"><h4>Presence</h4><p class="pb-for">For anyone ready to start showing up every week.</p>
+     <div class="pb-big"><div><b>8</b><span>reels a month</span></div><div><b>4</b><span>carousels a month</span></div></div>
+     <ul><li>1 guided shoot a month, 2 to 3 hours</li><li>Scripts and shot list</li><li>Editing and captions</li><li>Profile setup and posting</li><li>Monthly report</li></ul>
+     <a class="pb-btn" href="https://calendly.com/discoverstayup/45min">Start with Presence</a></div>
+    <div class="pb-p pb-hl"><h4>Authority</h4><p class="pb-for">For people who want to be the name others mention first.</p>
+     <div class="pb-big"><div><b>12</b><span>reels a month</span></div><div><b>8</b><span>carousels a month</span></div></div>
+     <ul><li>Everything in Presence</li><li>2 guided shoots a month</li><li>Your content reworked for LinkedIn</li><li>Comments and DMs managed for you</li><li>Monthly strategy call</li></ul>
+     <a class="pb-btn" href="https://calendly.com/discoverstayup/45min">Start with Authority</a></div>
+   </div>
+   <p class="pb-quote">Every plan is shaped around you, so you get a custom quote after your free audit.</p>
+  </div>
+
+  <div class="pb-sec">
+   <h3>From "I should post" to <em>posted</em></h3>
+   <ol class="pb-steps">
+    <li><b>Free audit</b><p>We review your profile and send you 3 fixes and 1 content idea.</p></li>
+    <li><b>Find your angle</b><p>One call to work out your story, your audience and your topics.</p></li>
+    <li><b>Shoot</b><p>We direct you on the day. Far away? We send scripts and a shot list, and you film on your phone.</p></li>
+    <li><b>Go live</b><p>We edit, you approve, we post. Then we use the results to plan next month.</p></li>
+   </ol>
+  </div>
+
+  <div class="pb-sec">
+   <h3>Before you say <em>"but I'm not..."</em></h3>
+   <details open><summary>I'm not a founder. Is this for me?</summary><p>Yes. Founders, CEOs, business owners, public figures, artists, chefs, coaches, teachers and more. If you're good at something and want to be known for it, it's for you.</p></details>
+   <details><summary>I'm not comfortable on camera.</summary><p>Most people aren't at first. You get a script, someone directing you, and as many takes as you need.</p></details>
+   <details><summary>I don't know what to talk about.</summary><p>That's our job. We start with your story and the questions people already ask you, and build your topics from there.</p></details>
+   <details><summary>Will I go viral?</summary><p>Nobody can honestly promise that. We promise steady, well-made content and a clear report on what's working each month.</p></details>
+  </div>
+
+  <div class="pb-end"><div><h3>What should the world know you for?</h3><p>Send us your profile. The audit is free and there's no obligation.</p></div>
+   <a class="pb-btn" href="https://wa.me/919131402699?text=Hi%20StayUp%2C%20I%27d%20like%20a%20free%20personal%20brand%20audit.">Get my free audit</a></div>
+ </div>
+</section>
+<script>
+(function(){
+ var P=[
+ ['Founder or CEO','🚀','Your Name','I build companies. I share how.',['Why I started','A decision I got wrong','What I look for when hiring','A day in my office']],
+ ['Business owner','🏪','Your Name','The person behind the shop.',['The first hour, before we open','What every customer asks me','How we choose what we sell','Why I chose this street']],
+ ['Public figure','🎤','Your Name','More than what you see on stage.',['What the day really looks like','A cause I care about','Your questions, answered','The people behind me']],
+ ['Chef','👨‍🍳','Your Name','Cooking, explained simply.',['One knife skill to learn first','Why your rice turns sticky','My market run','The dish I grew up on']],
+ ['Artist or musician','🎨','Your Name','Making things, out loud.',['From blank page to finished','The story behind this piece','My tools, and why','A rough first version']],
+ ['Coach or teacher','🏆','Your Name','I make hard things easier.',['The mistake beginners make','Learn this in 30 seconds','A myth I hear every week','How I plan a session']],
+ ['Expert','🧠','Your Name','Years of knowing, in 60 seconds.',['The question I get most','What I wish people knew','Myth or fact','How I got into this']],
+ ['Something else','✨','Your Name','Your talent goes here.',['How I learned this','Watch me do it','What people get wrong','Why I love it']]];
+ var L=['Story','Reel','Tip','Behind the scenes'];
+ // Runs once for each copy of the block, so it can sit on Home and on Services.
+ [].forEach.call(document.querySelectorAll('.pb:not([data-ready])'),function(root){
+ root.setAttribute('data-ready','1');
+ var c=root.querySelector('.pb-chips'),s=root.querySelector('.pb-screen');
+ function show(i,first){var p=P[i];
+  s.innerHTML='<div'+(first?'':' class="pb-pop"')+'><div class="pb-who"><div class="pb-face">'+p[1]+'</div><div><b>'+p[2]+'</b><span>'+p[3]+'</span></div></div><div class="pb-tiles">'+
+   p[4].map(function(t,k){return '<div class="pb-tile pb-t'+(k+1)+'"><i>'+L[k]+'</i>'+t+'</div>'}).join('')+'</div><p class="pb-ex">Example page: '+p[0].toLowerCase().replace('ceo','CEO')+'</p></div>';
+  [].forEach.call(c.children,function(b,k){b.setAttribute('aria-pressed',k===i)});}
+ P.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.textContent=p[0];b.onclick=function(){show(i)};c.appendChild(b)});
+ show(0,true);
+ });
+})();
+</script>
+<!-- ===== COPY TO HERE ===== -->
+<!-- Hide the altimeter (Ground ... Orbit) while the personal branding block is on screen -->
+<style>#alt{transition:opacity .3s,visibility .3s}#alt.pb-on{opacity:0;visibility:hidden;pointer-events:none}</style>
+<script>
+(function(){var alt=document.getElementById('alt'),els=document.querySelectorAll('#view-home .pb');if(!alt||!els.length||!('IntersectionObserver' in window))return;
+ var on=new Set();new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?on.add(e.target):on.delete(e.target)});alt.classList.toggle('pb-on',on.size>0)},{rootMargin:'-22% 0px -22% 0px'}).observe(els[0]);})();
+</script>
   <section class="scene" id="s4">
     <div class="wrap">
       <div class="sec-head shadow-txt rv"><span class="label">Services</span><h2 class="sig">Everything your brand needs to rise.</h2></div>
@@ -1524,6 +1719,195 @@ html.perf-2 .wk-lb{background:rgba(0,3,31,.97)}
     </div>
     <div class="grid" id="grid"></div>
     <p class="grid-hint">Every tile is a reel with sound. Hover to play it, click to open the full plan.</p>
+<!-- ===== COPY FROM HERE (Harvey) ===== -->
+<!-- Paste this whole block twice: 1) Home, just before the section with id s4 (Services stack). 2) Services, just before the section with class steps (How we work). -->
+<style>
+.pb{--blue:#1F3FFF;--navy:#000538;--cream:#FEF5E9;--sun:#FFC93C;--coral:#FF6B5E;
+  --d:'Fredoka',system-ui,sans-serif;--s:'Instrument Serif',serif;--l:'Josefin Sans',system-ui,sans-serif;
+  font-family:'Inter',system-ui,sans-serif;color:var(--navy);line-height:1.55;background:var(--cream);position:relative;z-index:1;text-align:left;overflow:hidden;
+  width:min(1240px,calc(100vw - 40px));left:50%;transform:translateX(-50%);margin:90px 0;border-radius:44px}
+.pb,.pb *{box-sizing:border-box}
+.pb *{margin:0;padding:0}
+.pb .pb-wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.pb .pb-eye{font:600 13px var(--l);letter-spacing:.2em;text-transform:uppercase;color:var(--blue)}
+.pb h2,.pb h3,.pb h4{text-transform:none;color:inherit}
+.pb h2{letter-spacing:0;font:700 clamp(40px,6.2vw,76px)/1.02 var(--d);letter-spacing:-.01em}
+.pb h3{letter-spacing:0;font:700 clamp(30px,3.8vw,46px)/1.08 var(--d);margin:12px 0 14px}
+.pb em{font-family:var(--s);font-style:italic;font-weight:400;font-size:1.1em}
+.pb a.pb-btn{display:inline-block;font:600 16px 'Inter',sans-serif;text-decoration:none;padding:16px 26px;border-radius:99px;transition:transform .2s}
+.pb a.pb-btn:hover{transform:translateY(-3px)}
+.pb :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+
+.pb .pb-hero{background:var(--blue);color:#fff;padding:88px 0 96px;overflow:hidden}
+.pb .pb-hero .pb-wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.pb .pb-hero .pb-eye{color:#fff;opacity:.85}
+.pb .pb-hero h2{margin:18px 0 22px}
+.pb .pb-hero h2 em{color:var(--sun)}
+.pb .pb-hero .pb-lede{font-size:19px;max-width:540px;color:#e3e8ff}
+.pb .pb-ask{font:600 18px var(--d);margin:34px 0 14px}
+.pb .pb-chips{display:flex;flex-wrap:wrap;gap:10px;max-width:560px}
+.pb .pb-chips button{font:500 15px 'Inter',sans-serif;color:#fff;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.4);
+  padding:11px 17px;border-radius:99px;cursor:pointer}
+.pb .pb-chips button[aria-pressed=true]{background:var(--sun);border-color:var(--sun);color:var(--navy);font-weight:600}
+
+.pb .pb-stage{position:relative;justify-self:center;width:320px}
+.pb .pb-stage::before{content:"";position:absolute;inset:40px -70px 30px;background:var(--sun);border-radius:50%}
+.pb .pb-phone{position:relative;background:var(--navy);border-radius:44px;padding:12px;transform:rotate(4deg);box-shadow:0 40px 70px -30px rgba(0,5,56,.7)}
+.pb .pb-screen{background:#fff;color:var(--navy);border-radius:33px;padding:22px 16px 16px}
+.pb .pb-who{display:flex;gap:13px;align-items:center}
+.pb .pb-face{width:62px;height:62px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:30px;background:var(--cream);border:3px solid var(--coral)}
+.pb .pb-who b{display:block;font:600 17px var(--d)}
+.pb .pb-who span{font-size:13px;color:#565b7d;line-height:1.35;display:block}
+.pb .pb-tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:18px}
+.pb .pb-tile{min-height:124px;border-radius:16px;padding:12px;font:600 15px/1.22 var(--d);display:flex;flex-direction:column;justify-content:space-between}
+.pb .pb-tile i{font:600 11px var(--l);letter-spacing:.1em;text-transform:uppercase}
+.pb .pb-t1{background:var(--navy);color:#fff}.pb .pb-t2{background:var(--sun)}.pb .pb-t3{background:var(--coral)}.pb .pb-t4{background:#DDE3FF}
+.pb .pb-ex{text-align:center;font-size:12px;color:#565b7d;margin-top:12px}
+.pb .pb-pop{animation:pbpop .35s ease both}
+@keyframes pbpop{from{transform:scale(.94)}to{transform:none}}
+
+.pb .pb-sec{padding:88px 0 0}
+.pb .pb-split{display:grid;grid-template-columns:1fr 1fr;border-radius:32px;overflow:hidden;margin-top:36px}
+.pb .pb-split>div{padding:40px}
+.pb .pb-you{background:#fff}.pb .pb-we{background:var(--navy);color:#fff}
+.pb .pb-split h4{font:700 28px var(--d);margin-bottom:18px}
+.pb .pb-split li{list-style:none;font-size:17px;padding:13px 0;border-top:1px solid rgba(0,5,56,.12)}
+.pb .pb-we li{border-color:rgba(255,255,255,.18)}
+
+.pb .pb-pk{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px;align-items:start}
+.pb .pb-p{background:#fff;border-radius:32px;padding:38px}
+.pb .pb-p.pb-hl{background:var(--blue);color:#fff}
+.pb .pb-p h4{font:700 36px/1 var(--d)}
+.pb .pb-p .pb-for{margin:10px 0 24px;font-size:16px;opacity:.85}
+.pb .pb-big{display:flex;gap:28px;margin-bottom:22px}
+.pb .pb-big b{display:block;font:700 52px/1 var(--d);color:var(--blue)}
+.pb .pb-hl .pb-big b{color:var(--sun)}
+.pb .pb-big span{font-size:14px}
+.pb .pb-p li{list-style:none;padding:11px 0 11px 30px;position:relative;font-size:16px;border-top:1px solid rgba(0,5,56,.1)}
+.pb .pb-p.pb-hl li{border-color:rgba(255,255,255,.22)}
+.pb .pb-p li::before{content:"✓";position:absolute;left:2px;font-weight:600;color:var(--blue)}
+.pb .pb-p.pb-hl li::before{color:var(--sun)}
+.pb .pb-p .pb-btn{margin-top:24px;background:var(--navy);color:#fff}
+.pb .pb-p.pb-hl .pb-btn{background:#fff;color:var(--blue)}
+.pb .pb-quote{margin-top:18px;font-size:15px;color:#4a4f72}
+
+.pb ol.pb-steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:34px}
+.pb .pb-steps li{border-top:4px solid var(--blue);padding-top:18px}
+.pb .pb-steps b{font:600 21px var(--d);display:block;margin-bottom:6px}
+.pb .pb-steps p{font-size:15.5px;color:#3a3f66}
+
+.pb details{background:#fff;border-radius:20px;padding:20px 26px;margin-top:12px}
+.pb summary{font:600 19px var(--d);cursor:pointer}
+.pb details p{margin-top:10px;color:#3a3f66;max-width:760px}
+
+.pb .pb-end{background:var(--sun);border-radius:36px;padding:56px;margin:88px 0;display:flex;justify-content:space-between;align-items:center;gap:32px}
+.pb .pb-end h3{margin:0 0 10px;max-width:640px}
+.pb .pb-end .pb-btn{background:var(--navy);color:#fff;white-space:nowrap}
+@media(max-width:900px){
+ .pb{width:calc(100vw - 20px);border-radius:30px;margin:60px 0}
+ .pb .pb-wrap{padding:0 20px}
+ .pb .pb-hero{padding:60px 0 72px}
+ .pb .pb-hero .pb-wrap,.pb .pb-split,.pb .pb-pk{grid-template-columns:1fr}
+ .pb .pb-stage{width:290px;margin-top:8px}.pb .pb-stage::before{inset:40px -20px 30px}
+ .pb ol.pb-steps{grid-template-columns:1fr 1fr}
+ .pb .pb-sec{padding-top:64px}.pb .pb-split>div,.pb .pb-p{padding:28px}
+ .pb .pb-end{flex-direction:column;align-items:flex-start;padding:36px 28px;margin:64px 0}
+}
+@media(max-width:520px){.pb ol.pb-steps{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.pb .pb-pop{animation:none}.pb a.pb-btn{transition:none}}
+</style>
+
+<section class="pb" aria-label="Personal branding">
+ <div class="pb-hero"><div class="pb-wrap">
+  <div>
+   <div class="pb-eye">Personal branding</div>
+   <h2>Everyone has a talent. <em>Show yours</em> to the world.</h2>
+   <p class="pb-lede">You bring what you know, what you make or what you do best. We turn it into content people remember you for: planned, scripted, edited and posted every month.</p>
+   <p class="pb-ask">What are you known for? Pick one.</p>
+   <div class="pb-chips" role="group" aria-label="What are you known for?"></div>
+  </div>
+  <div class="pb-stage"><div class="pb-phone"><div class="pb-screen" aria-live="polite"></div></div></div>
+ </div></div>
+
+ <div class="pb-wrap">
+  <div class="pb-sec">
+   <h3>You do the talking. <em>We do the rest.</em></h3>
+   <div class="pb-split">
+    <div class="pb-you"><h4>Your part</h4><ul>
+     <li>Tell us your story and what you're good at</li>
+     <li>Show up for one or two guided shoots a month</li>
+     <li>Approve your content before it goes live</li></ul></div>
+    <div class="pb-we"><h4>Our part</h4><ul>
+     <li>Find the topics people should know you for</li>
+     <li>Write your scripts in the way you speak</li>
+     <li>Direct the shoot, then edit and design everything</li>
+     <li>Post it all and tell you what worked</li></ul></div>
+   </div>
+  </div>
+
+  <div class="pb-sec">
+   <h3>Two ways to <em>build your name</em></h3>
+   <div class="pb-pk">
+    <div class="pb-p"><h4>Presence</h4><p class="pb-for">For anyone ready to start showing up every week.</p>
+     <div class="pb-big"><div><b>8</b><span>reels a month</span></div><div><b>4</b><span>carousels a month</span></div></div>
+     <ul><li>1 guided shoot a month, 2 to 3 hours</li><li>Scripts and shot list</li><li>Editing and captions</li><li>Profile setup and posting</li><li>Monthly report</li></ul>
+     <a class="pb-btn" href="https://calendly.com/discoverstayup/45min">Start with Presence</a></div>
+    <div class="pb-p pb-hl"><h4>Authority</h4><p class="pb-for">For people who want to be the name others mention first.</p>
+     <div class="pb-big"><div><b>12</b><span>reels a month</span></div><div><b>8</b><span>carousels a month</span></div></div>
+     <ul><li>Everything in Presence</li><li>2 guided shoots a month</li><li>Your content reworked for LinkedIn</li><li>Comments and DMs managed for you</li><li>Monthly strategy call</li></ul>
+     <a class="pb-btn" href="https://calendly.com/discoverstayup/45min">Start with Authority</a></div>
+   </div>
+   <p class="pb-quote">Every plan is shaped around you, so you get a custom quote after your free audit.</p>
+  </div>
+
+  <div class="pb-sec">
+   <h3>From "I should post" to <em>posted</em></h3>
+   <ol class="pb-steps">
+    <li><b>Free audit</b><p>We review your profile and send you 3 fixes and 1 content idea.</p></li>
+    <li><b>Find your angle</b><p>One call to work out your story, your audience and your topics.</p></li>
+    <li><b>Shoot</b><p>We direct you on the day. Far away? We send scripts and a shot list, and you film on your phone.</p></li>
+    <li><b>Go live</b><p>We edit, you approve, we post. Then we use the results to plan next month.</p></li>
+   </ol>
+  </div>
+
+  <div class="pb-sec">
+   <h3>Before you say <em>"but I'm not..."</em></h3>
+   <details open><summary>I'm not a founder. Is this for me?</summary><p>Yes. Founders, CEOs, business owners, public figures, artists, chefs, coaches, teachers and more. If you're good at something and want to be known for it, it's for you.</p></details>
+   <details><summary>I'm not comfortable on camera.</summary><p>Most people aren't at first. You get a script, someone directing you, and as many takes as you need.</p></details>
+   <details><summary>I don't know what to talk about.</summary><p>That's our job. We start with your story and the questions people already ask you, and build your topics from there.</p></details>
+   <details><summary>Will I go viral?</summary><p>Nobody can honestly promise that. We promise steady, well-made content and a clear report on what's working each month.</p></details>
+  </div>
+
+  <div class="pb-end"><div><h3>What should the world know you for?</h3><p>Send us your profile. The audit is free and there's no obligation.</p></div>
+   <a class="pb-btn" href="https://wa.me/919131402699?text=Hi%20StayUp%2C%20I%27d%20like%20a%20free%20personal%20brand%20audit.">Get my free audit</a></div>
+ </div>
+</section>
+<script>
+(function(){
+ var P=[
+ ['Founder or CEO','🚀','Your Name','I build companies. I share how.',['Why I started','A decision I got wrong','What I look for when hiring','A day in my office']],
+ ['Business owner','🏪','Your Name','The person behind the shop.',['The first hour, before we open','What every customer asks me','How we choose what we sell','Why I chose this street']],
+ ['Public figure','🎤','Your Name','More than what you see on stage.',['What the day really looks like','A cause I care about','Your questions, answered','The people behind me']],
+ ['Chef','👨‍🍳','Your Name','Cooking, explained simply.',['One knife skill to learn first','Why your rice turns sticky','My market run','The dish I grew up on']],
+ ['Artist or musician','🎨','Your Name','Making things, out loud.',['From blank page to finished','The story behind this piece','My tools, and why','A rough first version']],
+ ['Coach or teacher','🏆','Your Name','I make hard things easier.',['The mistake beginners make','Learn this in 30 seconds','A myth I hear every week','How I plan a session']],
+ ['Expert','🧠','Your Name','Years of knowing, in 60 seconds.',['The question I get most','What I wish people knew','Myth or fact','How I got into this']],
+ ['Something else','✨','Your Name','Your talent goes here.',['How I learned this','Watch me do it','What people get wrong','Why I love it']]];
+ var L=['Story','Reel','Tip','Behind the scenes'];
+ // Runs once for each copy of the block, so it can sit on Home and on Services.
+ [].forEach.call(document.querySelectorAll('.pb:not([data-ready])'),function(root){
+ root.setAttribute('data-ready','1');
+ var c=root.querySelector('.pb-chips'),s=root.querySelector('.pb-screen');
+ function show(i,first){var p=P[i];
+  s.innerHTML='<div'+(first?'':' class="pb-pop"')+'><div class="pb-who"><div class="pb-face">'+p[1]+'</div><div><b>'+p[2]+'</b><span>'+p[3]+'</span></div></div><div class="pb-tiles">'+
+   p[4].map(function(t,k){return '<div class="pb-tile pb-t'+(k+1)+'"><i>'+L[k]+'</i>'+t+'</div>'}).join('')+'</div><p class="pb-ex">Example page: '+p[0].toLowerCase().replace('ceo','CEO')+'</p></div>';
+  [].forEach.call(c.children,function(b,k){b.setAttribute('aria-pressed',k===i)});}
+ P.forEach(function(p,i){var b=document.createElement('button');b.type='button';b.textContent=p[0];b.onclick=function(){show(i)};c.appendChild(b)});
+ show(0,true);
+ });
+})();
+</script>
+<!-- ===== COPY TO HERE ===== -->
     <section class="steps" aria-labelledby="steps-h">
       <h2 id="steps-h" class="label">How we work</h2>
       <ol>
