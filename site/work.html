@@ -2187,6 +2187,10 @@ html.perf-2 .wk-lb{background:rgba(0,3,31,.97)}
 .pbf .pbf-alt a.pbf-mail{background:var(--navy)}
 .pbf .pbf-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 .pbf :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+/* the form opens above the site's drawn cursor (#cur), so show the normal pointer inside it */
+html.cursor-on .pbf,html.cursor-on .pbf *{cursor:auto!important}
+html.cursor-on .pbf button,html.cursor-on .pbf select,html.cursor-on .pbf a,html.cursor-on .pbf label{cursor:pointer!important}
+html.cursor-on .pbf input,html.cursor-on .pbf textarea{cursor:text!important}
 @media(max-width:520px){.pbf-in{padding:28px 20px 22px}.pbf .pbf-two{grid-template-columns:1fr}.pbf h2{font-size:28px}}
 </style>
 <dialog class="pbf" id="pbf" aria-labelledby="pbf-h">
