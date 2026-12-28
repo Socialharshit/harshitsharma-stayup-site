@@ -65,3 +65,9 @@ The personal branding section (on Home and Services) has three buttons, Start wi
 - The Blog link in the top menu, the phone tab bar and the footers is a normal link to `/blog/`, not a `data-go` button.
 - New articles go in `sitemap.xml` and `llms.txt` too.
 - `site/4fd9db3a65e536e384c0795ae48e262e.txt` is the IndexNow key. After adding or changing pages, announce them to Bing with a POST to https://www.bing.com/indexnow (host stayupsocial.com, this key, and the page addresses). Google is told through Search Console.
+
+## Google Analytics
+
+- Google tag `GTM-P4P8ZHG6` (sends to Analytics property `G-LC8TLE9YMM`) sits right after `<head>` on every page: `index.html` (copied into services, work and contact by `tools/build_pages.py`), `404.html` and each blog page. A new blog article needs the same block.
+- Key events sent by the site: `whatsapp_click`, `calendly_click`, and `generate_lead` when a personal branding request is sent (package name only, never name, email or phone).
+- No cookie consent banner yet: decide with a lawyer whether one is needed.
