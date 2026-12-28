@@ -58,3 +58,10 @@ The personal branding section (on Home and Services) has three buttons, Start wi
 - If Web3Forms fails, the form tries Netlify Forms (form `personal-brand`). That route only works once **Forms → Enable form detection** is on in Netlify.
 - The visitor sees "Request sent" only after one of the two routes accepts the request. Otherwise they see "Not sent yet" with Try again, and the request is kept on their device and resent in the background.
 - Web3Forms rejects requests from servers, so test the form from a real phone or laptop.
+
+## Blog
+
+- `site/blog/` is a separate set of plain pages (not views inside `index.html`): `/blog/` and one folder per article, styled by `blog/blog.css`. Edit those files directly; `tools/build_pages.py` does not touch them.
+- The Blog link in the top menu, the phone tab bar and the footers is a normal link to `/blog/`, not a `data-go` button.
+- New articles go in `sitemap.xml` and `llms.txt` too.
+- `site/4fd9db3a65e536e384c0795ae48e262e.txt` is the IndexNow key. After adding or changing pages, announce them to Bing with a POST to https://www.bing.com/indexnow (host stayupsocial.com, this key, and the page addresses). Google is told through Search Console.
