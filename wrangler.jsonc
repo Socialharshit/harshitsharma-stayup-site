@@ -1,0 +1,11 @@
+{
+  // Cloudflare hosting for stayupsocial.com (replaces netlify.toml). Only site/ is published.
+  "name": "stayupsocial",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site",
+    // /services serves services.html, /blog/ serves blog/index.html
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
