@@ -1,0 +1,4 @@
+# Cloudflare Pages redirects.
+# /services, /work and /contact need no rule: Cloudflare serves services.html etc. at those addresses by itself.
+# www -> stayupsocial.com is set in the Cloudflare dashboard (Rules > Redirect Rules), not here.
+/dm  /contact  301
