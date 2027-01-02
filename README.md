@@ -10,15 +10,16 @@ The live website for StayUp Social: Home, Services, Work and DM pages.
 - `site/services.html`, `site/work.html` and `site/contact.html` are made from it by `python3 tools/build_pages.py`. Run that after every change to `index.html`. Each copy opens on its own view with its own title, description and canonical address, taken from the `#routes` block in `index.html`.
 - `site/logo`, `site/services`, `site/reels`, `site/bg`, `site/clients`, `site/founder` hold the media.
 - `site/vendor/three.min.js` is the 3D library, served from the site itself.
-- `netlify.toml` tells Netlify to publish `site/` and sets caching and security headers.
+- `site/_headers` and `site/_redirects` set caching, security headers and the `/dm` redirect on Cloudflare Pages.
+- `netlify.toml` holds the same rules for Netlify (the old host), kept as a fallback.
 
 ## Publishing
 
-Netlify deploys automatically every time `main` changes. Every deploy is kept, so any earlier version can be restored from **Netlify → Deploys → Publish deploy**.
+Cloudflare Pages (project linked to this GitHub repo) deploys automatically every time `main` changes. Settings: no build command, build output directory `site`. Every deploy is kept, so any earlier version can be restored from **Workers & Pages → the project → Deployments → Rollback**.
 
 ## Domain
 
-The site lives at https://stayupsocial.com (registered at GoDaddy). `www.stayupsocial.com` redirects there (see `netlify.toml`). The canonical link, link-preview tags, `robots.txt` and `sitemap.xml` all use this address.
+The site lives at https://stayupsocial.com (registered at GoDaddy). DNS is on Cloudflare (nameservers changed at GoDaddy). `www.stayupsocial.com` redirects there through a Cloudflare Redirect Rule (**Rules → Redirect Rules**). The canonical link, link-preview tags, `robots.txt` and `sitemap.xml` all use this address.
 
 ## Work page
 
@@ -48,7 +49,7 @@ Every device gets the same full look (3D sky, moving gallery wall, glass). The h
 
 ## Contact form
 
-The DM page sends leads to Netlify Forms (form name `contact`). Turn on **Forms → Enable form detection** in Netlify once, and add an email notification. If a send fails, the chat offers a pre-filled WhatsApp message instead.
+The DM page emails leads to stayupsocial@gmail.com through **Web3Forms** (same key as the personal branding form). Netlify Forms (form `contact`) is tried only if Web3Forms fails, and only works on Netlify. If a send fails, the chat offers a pre-filled WhatsApp message instead.
 
 ## Personal branding requests
 

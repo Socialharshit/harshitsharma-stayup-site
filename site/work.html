@@ -2990,11 +2990,17 @@ async function send(btn,tray,run){
   if(!w&&!m){err.textContent='Add a WhatsApp number or an email.';$('#f-wa').focus();return}
   if(m&&!/^\S+@\S+\.\S+$/.test(m)){err.textContent='That email looks incomplete. Check it and try again.';$('#f-mail').focus();return}
   btn.disabled=true;
-  // deliver the lead: Netlify Forms when hosted on Netlify (its responses carry x-nf-request-id)
+  // deliver the lead: Web3Forms emails it to stayupsocial@gmail.com (works on any host).
+  // Netlify Forms is tried only if Web3Forms fails (its responses carry x-nf-request-id).
   const A=chat.ans, info={name:n,whatsapp:w,email:m,intent:A.intent||'',services:[].concat(A.services||[]).join(', '),business:A.biz||'',budget:A.budget||'',start:A.when||''};
   const waText=`Hi StayUp Social, I'm ${n}. `+[info.services&&('Interested in: '+info.services),info.business&&('Business: '+info.business),info.budget&&('Budget: '+info.budget),info.start&&('Start: '+info.start),w&&('WhatsApp: '+w),m&&('Email: '+m)].filter(Boolean).join('. ');
-  const delivered=fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({'form-name':'contact','bot-field':'',...info}).toString()})
-    .then(r=>r.ok&&r.headers.has('x-nf-request-id')).catch(()=>false);
+  const W3F_KEY='64590361-1b44-43ff-9f03-2a189615ae2d'; // public by design: it only says where to send
+  const w3f={access_key:W3F_KEY,subject:'New DM enquiry: '+n+(info.services?' ('+info.services+')':''),from_name:'StayUp Social website',botcheck:'',...info};
+  if(m) w3f.replyto=m;
+  const viaW3F=fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Accept':'application/json'},body:new URLSearchParams(w3f)})
+    .then(r=>r.json()).then(j=>!!(j&&j.success)).catch(()=>false);
+  const delivered=viaW3F.then(ok=>ok||fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({'form-name':'contact','bot-field':'',...info}).toString()})
+    .then(r=>r.ok&&r.headers.has('x-nf-request-id')).catch(()=>false));
   if(!RM){const r=btn.getBoundingClientRect(),pl=document.createElementNS('http://www.w3.org/2000/svg','svg');pl.setAttribute('class','plane');pl.innerHTML='<use href="#i-send"/>';pl.style.left=r.left+'px';pl.style.top=r.top+'px';document.body.appendChild(pl);
     pl.animate([{transform:'translate(0,0) rotate(0) scale(1)'},{transform:'translate(-40px,30px) rotate(-10deg) scale(1.2)',offset:.2},{transform:`translate(${Math.min(260,innerWidth-r.left)}px,${-r.top-140}px) rotate(20deg) scale(.6)`}],{duration:1100,easing:'cubic-bezier(.5,0,.6,1)'}).finished.then(()=>pl.remove())}
   sfx.ding(); tray.remove();
